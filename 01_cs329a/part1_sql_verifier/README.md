@@ -1,6 +1,7 @@
 ﻿# Part 1: SQL Verifier Loop
 
-```mermaid
+```
+mermaid
 flowchart TD
     A[User Task: Natural Language Query] --> B[Generator: LLM]
     B -->|Generates SQL| C[Verifier: SQLite :memory:]
